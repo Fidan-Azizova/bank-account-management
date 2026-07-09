@@ -1,4 +1,4 @@
-# 🏦 Bank Account Management System API
+ Bank Account Management System API
 
 Bu layihə **Java 17** və **Spring Boot 3** istifadə edilərək yaradılmış sadə bir Bank Hesablarının İdarəedilməsi REST API layihəsidir.
 
